@@ -1,4 +1,4 @@
-* <h1>Flat Life Application</h1> 
+<h1>Flat Life Application</h1> 
 <h2>Planning Report</h2>
 
 <h3>What we want to achieve</h3>
