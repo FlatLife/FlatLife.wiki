@@ -30,7 +30,7 @@ Because each flat 'profile' will have more than a single member connected, we ar
 
 When users make changes they will modify their local devices database and then sync that with the remote database. If another used in the same flat 'profile' and connected to the internet they will receive these changes as soon as the application can update.
 
-<h3>Ownership of Profile</h3>
+<h3>Ownership of Profiles</h3>
 The original user that creates the flat 'profile' will be set as the owner. The owner is allowed to add and remove people. They are also allowed to give other users of the flat 'profile' permissions to add users as well. If a flat 'profile' has no members left then it will be deleted. The flat owner has the option to remove all users and delete the flat 'profile'.
 
 <h3>Firebase</h3>
