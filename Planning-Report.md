@@ -23,3 +23,15 @@ We will be needing a database to store and sync data between multiple devices. F
 
 <h3>Building Process</h3>
 We will split into two teams of two between our group. One half working on creating the workings of the database and the other focusing on the core code of the application. Members from each pair will split off into creating the interface and other aspects of the application as required. This should help delegate the load of work and ensure that we do not focus all our efforts on singular parts of the application. This will also help improve our quality of code as we will not be conflicting with each others style of code. 
+
+<h2>Functionality</h2>
+<h3>Overview</h3>
+Because each flat 'profile' will have more than a single member connected, we are going to create a remote database for users to sync their data with other users. These users will need to be connected to the internet to be able to make changes and see latest updates. They will still be able to read the latest updated changes synced to their device if they are offline.
+
+When users make changes they will modify their local devices database and then sync that with the remote database. If another used in the same flat 'profile' and connected to the internet they will receive these changes as soon as the application can update.
+
+<h3>Ownership of Profile</h3>
+The original user that creates the flat 'profile' will be set as the owner. The owner is allowed to add and remove people. They are also allowed to give other users of the flat 'profile' permissions to add users as well. If a flat 'profile' has no members left then it will be deleted. The flat owner has the option to remove all users and delete the flat 'profile'.
+
+<h3>Firebase</h3>
+Firebase is our method of choice for the remote database. As Firebase is a google product we will use their sign in methods to add users to flat 'profiles' (sign in methods such as, Google, Facebook, Twitter, etc). Those users will then be connected with their chosen flat profile. 
