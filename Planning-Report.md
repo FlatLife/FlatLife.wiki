@@ -22,7 +22,15 @@ Because of this we will be using Java to create our front end and C++ for the ba
 We will be needing a database to store and sync data between multiple devices. Firebase is what we have chosen to use to store our data. We will also be using Java to connect to this database read and write from it. 
 
 <h2>Build Process</h2>
-We will split into two teams between our group. One half working on creating the database and the other focusing on the core code of the application. After we having a structure completed for our application, members from each pair will split off into creating the interface and other aspects of the application as when ready. This will help us focus on the core workings of the application before making it look nice and attractive. This will also help delegate the load of work and ensure that we do not focus all our efforts on singular parts of the application. This will also help improve our quality of code as we will not be conflicting with each others styles and will allow us to concentrate on the workings of our portion without having to have in-depth knowledge of the whole project. 
+We will split into two teams between our group. One half working on creating the database and the other focusing on the core code of the application. 
+
+Shaye McKay - Database Functionality
+Gavin Trebilcock - Database Functionality
+
+Josh Lieshout - Core Application Functionality
+Max Newll - Core Application Functionality
+
+After we having a structure completed for our application, members from each pair will split off into creating the interface and other aspects of the application as when ready. This will help us focus on the core workings of the application before making it look nice and attractive. This will also help delegate the load of work and ensure that we do not focus all our efforts on singular parts of the application. This will also help improve our quality of code as we will not be conflicting with each others styles and will allow us to concentrate on the workings of our portion without having to have in-depth knowledge of the whole project. 
 
 <h2>Functionality</h2>
 <h3>Overview</h3>
@@ -31,7 +39,8 @@ Because each flat 'profile' will have more than a single member connected, we ar
 When users make changes they will modify their local devices database and then sync that with the remote database. If another used in the same flat 'profile' and connected to the internet they will receive these changes as soon as the application can update.
 
 <h3>Ownership of Profiles</h3>
-The original user that creates the flat 'profile' will be set as the owner. The owner is allowed to add and remove people. They are also allowed to give other users of the flat 'profile' permissions to add users as well. If a flat 'profile' has no members left then it will be deleted. The flat owner has the option to remove all users and delete the flat 'profile'.
+The original user that creates the flat 'profile' will be set as the owner. The owner is allowed to add and remove people. They are also allowed to give other users of the flat 'profile' permissions to add users as well. If a flat 'profile' has no members left then it will be deleted. The flat owner has the option to remove all users and delete the flat 'profile' simultaneously. If the owner of the flat wants to leave the 'profile' they can do so by first giving another member of that profile their ownership rights and then can leave.
 
 <h3>Firebase</h3>
 Firebase is our method of choice for the remote database. As Firebase is a google product we will use their sign in methods to add users to flat 'profiles' (sign in methods such as, Google, Facebook, Twitter, etc). Those users will then be connected with their chosen flat profile. 
+
