@@ -49,8 +49,10 @@ The original user that creates the flat 'profile' will be set as the owner. The 
 Firebase is our method of choice for the remote database. As Firebase is a google product we will use their sign in methods to add users to flat 'profiles' (sign in methods such as, Google, Facebook, Twitter, etc). Those users will then be connected with their chosen flat profile. 
 
 <h3>Billing Manager</h3>
+With this feature you will be able to set dates when bills will be due each month. You can input the total amount of a bill and decide whether you want to manually split it up between members or if you want it to automatically split it evenly between all members of the flat. You will be able to set up multiple bill payments simultaneously and set amounts for each member according to that bill. Members can then tick off what bills they have paid when they have paid them. This will allow each members a place to come and see what bills are due for them and show who is paying them on time and who is not.
 
 <h3>Chores Checklist/Household Activities</h3>
+
 These will work both in a similar way. Being able to set and activity or a chore on the interface and set reminders for such will be the main functionality of this feature. 
 
 For Chores Checklist you will be able to create chores and assign members of your flat to them for certain days of the week. You can (or the user assigned) choose to set a reminder for that user to received an notification on their device to remind them that they chore needs to be done. When the user has (or has not) done their chores they can tick off that they have done it for that day. This will allow other members of the flat to see who is assigned to what chores on what days and who is completing them.  
@@ -58,6 +60,7 @@ For Chores Checklist you will be able to create chores and assign members of you
 The Household Activities will work much the same. Members will be able to create an activity for a certain date and time and have other members of the household receive a notification when the activity is created and also shortly before the activity begins. This will allow members to know about activities that the household will participating in.
 
 <h3>Household Noticeboard</h3>
+This will be a generally used feature for whatever the users desire. It will be basically a noticeboard where people can put statements, comments, announcements and more. Allowing members of the flat to communicate together.
 
 <h2>Reasons for our Application</h2>
 Most of our team are now in a flatting situation where we have multiple people living in the same household. We all agree that at times it can be hard to manage bill payments, delegation of chores and getting things across to the other members of your household. We want to create an application that would help students like us or others in a similar type of living situation. With our main list of features we hope to be able to make it easier to manage the problems mentioned before. Making it simple and easy to use will be key aspects that we will have to focus on to achieve this. Making life less stressful, not more frustrating is our main goal. 
