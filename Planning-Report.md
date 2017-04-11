@@ -32,9 +32,19 @@ Gavin Trebilcock
 <h4>Team 2 - Core Application Functionality</h4>
 Josh Lieshout
 
-Max Newll
+Max Newall
 
 After we having a structure completed for our application, members from each pair will split off into creating the interface and other aspects of the application as when ready. This will help us focus on the core workings of the application before making it look nice and attractive. This will also help delegate the load of work and ensure that we do not focus all our efforts on singular parts of the application. This will also help improve our quality of code as we will not be conflicting with each others styles and will allow us to concentrate on the workings of our portion without having to have in-depth knowledge of the whole project. 
+
+<h2>Deadlines</h2>
+
+1st May - Have Chores Checklist implemented and working with the database over multiple devices.
+
+15th May - Basic interface design created and another feature implemented.
+
+22nd May - Have all features implemented (4 main devices) and begin ironing out bugs
+
+29th May - Have core functionality working and be able to test features on our own devices.
 
 <h2>Functionality</h2>
 <h3>Overview</h3>
