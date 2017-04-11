@@ -36,6 +36,8 @@ Max Newall
 
 After we having a structure completed for our application, members from each pair will split off into creating the interface and other aspects of the application as when ready. This will help us focus on the core workings of the application before making it look nice and attractive. This will also help delegate the load of work and ensure that we do not focus all our efforts on singular parts of the application. This will also help improve our quality of code as we will not be conflicting with each others styles and will allow us to concentrate on the workings of our portion without having to have in-depth knowledge of the whole project. 
 
+We have already set a time on Friday at 1pm to meet every week to catch up on our progress of the project. We also have a group chat on Facebook that we can use to discuss the project and talk about any queries. We will aim to meet more a week and will arrange that through the Facebook chat. We will work from home mainly making sure we comment well with our changes to GitHub to show what we have changed. Also keeping in contact through Facebook will allow us to keep up to date with the rest of the team.
+
 <h2>Deadlines</h2>
 
 1st May - Have Chores Checklist implemented and working with the database over multiple devices.
