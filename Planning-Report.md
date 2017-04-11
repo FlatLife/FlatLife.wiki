@@ -24,14 +24,15 @@ We will be needing a database to store and sync data between multiple devices. F
 <h2>Build Process</h2>
 We will split into two teams between our group. One half working on creating the database and the other focusing on the core code of the application. 
 
+<h4>Team 1 - Database Functionality</h4>
+Shaye McKay
 
-Shaye McKay - Database Functionality
+Gavin Trebilcock
 
-Gavin Trebilcock - Database Functionality
+<h4>Team 2 - Core Application Functionality</h4>
+Josh Lieshout
 
-Josh Lieshout - Core Application Functionality
-
-Max Newll - Core Application Functionality
+Max Newll
 
 After we having a structure completed for our application, members from each pair will split off into creating the interface and other aspects of the application as when ready. This will help us focus on the core workings of the application before making it look nice and attractive. This will also help delegate the load of work and ensure that we do not focus all our efforts on singular parts of the application. This will also help improve our quality of code as we will not be conflicting with each others styles and will allow us to concentrate on the workings of our portion without having to have in-depth knowledge of the whole project. 
 
