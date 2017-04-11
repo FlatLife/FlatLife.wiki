@@ -48,6 +48,12 @@ The original user that creates the flat 'profile' will be set as the owner. The 
 <h3>Firebase</h3>
 Firebase is our method of choice for the remote database. As Firebase is a google product we will use their sign in methods to add users to flat 'profiles' (sign in methods such as, Google, Facebook, Twitter, etc). Those users will then be connected with their chosen flat profile. 
 
+<h3>Billing Manager</h3>
+
+<h3>Chores Checklist/Household Activities</h3>
+These will work both in a similar way
+
+<h3>Household Noticeboard</h3>
 
 <h2>Reasons for our Application</h2>
 Most of our team are now in a flatting situation where we have multiple people living in the same household. We all agree that at times it can be hard to manage bill payments, delegation of chores and getting things across to the other members of your household. We want to create an application that would help students like us or others in a similar type of living situation. With our main list of features we hope to be able to make it easier to manage the problems mentioned before. Making it simple and easy to use will be key aspects that we will have to focus on to achieve this. Making life less stressful, not more frustrating is our main goal. 
