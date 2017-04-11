@@ -51,9 +51,18 @@ Firebase is our method of choice for the remote database. As Firebase is a googl
 <h3>Billing Manager</h3>
 
 <h3>Chores Checklist/Household Activities</h3>
-These will work both in a similar way
+These will work both in a similar way. Being able to set and activity or a chore on the interface and set reminders for such will be the main functionality of this feature. 
+
+For Chores Checklist you will be able to create chores and assign members of your flat to them for certain days of the week. You can (or the user assigned) choose to set a reminder for that user to received an notification on their device to remind them that they chore needs to be done. When the user has (or has not) done their chores they can tick off that they have done it for that day. This will allow other members of the flat to see who is assigned to what chores on what days and who is completing them.  
+
+The Household Activities will work much the same. Members will be able to create an activity for a certain date and time and have other members of the household receive a notification when the activity is created and also shortly before the activity begins. This will allow members to know about activities that the household will participating in.
 
 <h3>Household Noticeboard</h3>
 
 <h2>Reasons for our Application</h2>
 Most of our team are now in a flatting situation where we have multiple people living in the same household. We all agree that at times it can be hard to manage bill payments, delegation of chores and getting things across to the other members of your household. We want to create an application that would help students like us or others in a similar type of living situation. With our main list of features we hope to be able to make it easier to manage the problems mentioned before. Making it simple and easy to use will be key aspects that we will have to focus on to achieve this. Making life less stressful, not more frustrating is our main goal. 
+
+<h2>Backup Plan</h2>
+We have our main feature list and then our extras. We will do our best with our deadlines to include as many features as possible, but if time runs out on us we will cut out the features that are not core aspects of our application.
+
+We understand it is difficult to build an application with networking and remote database features. We feel that this is a core part of our application and will do our best to achieve this. However if we do not manage to successfully achieve this then we will resort our application to being locally based. Being an application that still has the included features but will be only local to the user running it. If a user wants to share data with another they will have to do that personally. We feel this will still be a great application if we have to resort to this option.
