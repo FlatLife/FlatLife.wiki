@@ -38,6 +38,8 @@ After we having a structure completed for our application, members from each pai
 
 We have already set a time on Friday at 1pm to meet every week to catch up on our progress of the project. We also have a group chat on Facebook that we can use to discuss the project and talk about any queries. We will aim to meet more a week and will arrange that through the Facebook chat. We will work from home mainly making sure we comment well with our changes to GitHub to show what we have changed. Also keeping in contact through Facebook will allow us to keep up to date with the rest of the team.
 
+To ensure the quality of our project we will be using Travis CI to automatically build using Gradle, and test the coverage using either Coverity or Coveralls. These tools all support Android projects.
+
 <h2>Deadlines</h2>
 
 1st May - Have Chores Checklist implemented and working with the database over multiple devices.
