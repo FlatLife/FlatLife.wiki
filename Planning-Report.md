@@ -20,11 +20,11 @@ Because of this, we will be using Java to create our front-end and Java combined
 We will be needing a database to store and sync data between multiple devices. Firebase is what we have chosen to use to store our data. We will also be using Java to connect to this database read and write from it. 
 
 <h2>Mockups</h2>
-[[https://github.com/FlatLife/FlatLife/m1.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/m2.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/m3.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/m4.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/m5.png|alt=octocat]]
+[[https://github.com/FlatLife/FlatLife/Mockups/m1.png|alt=octocat]]
+[[https://github.com/FlatLife/FlatLife/Mockups/m2.png|alt=octocat]]
+[[https://github.com/FlatLife/FlatLife/Mockups/m3.png|alt=octocat]]
+[[https://github.com/FlatLife/FlatLife/Mockups/m4.png|alt=octocat]]
+[[https://github.com/FlatLife/FlatLife/Mockups/m5.png|alt=octocat]]
 
 <h2>Build Process</h2>
 We will split into two teams between our group. One-half working on creating the database and the other focusing on the core code of the application. 
