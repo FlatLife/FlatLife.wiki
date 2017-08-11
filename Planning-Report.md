@@ -21,10 +21,10 @@ We will be needing a database to store and sync data between multiple devices. F
 
 <h2>Mockups</h2>
 [[https://raw.githubusercontent.com/FlatLife/FlatLife/master/Mockups/m1.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/tree/master/Mockups/m2.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/Mockups/m3.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/Mockups/m4.png|alt=octocat]]
-[[https://github.com/FlatLife/FlatLife/Mockups/m5.png|alt=octocat]]
+[[https://raw.githubusercontent.com/FlatLife/FlatLife/master/Mockups/m2.png|alt=octocat]]
+[[https://raw.githubusercontent.com/FlatLife/FlatLife/master/Mockups/m3.png|alt=octocat]]
+[[https://raw.githubusercontent.com/FlatLife/FlatLife/master/Mockups/m4.png|alt=octocat]]
+[[https://raw.githubusercontent.com/FlatLife/FlatLife/master/Mockups/m5.png|alt=octocat]]
 
 <h2>Build Process</h2>
 We will split into two teams between our group. One-half working on creating the database and the other focusing on the core code of the application. 
