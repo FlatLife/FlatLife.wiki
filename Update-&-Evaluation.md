@@ -5,6 +5,7 @@ Due to time restraints for dates on when the program was due, there were many fe
 
 
 <h2>Testing and our Findings</h2>
+
 Over the semester break we all as a group tested the application ourselves looking for bugs and design flaws. Our functionality was working correctly. However the application felt very lackluster and lacking an enjoyable feel to it. We all agreed that while the UI layout was good, it was plain and basic and needed a makeover. More colors and images needed to populate the screen real-estate to keep things more interesting for the user.
 
 We also found that our application was lacking some basic features that users would tend to expect when it comes to using a modern application. We had problems with our keyboard functionality that were not intuitive to the user. Clicking on an area that was not populated by the keyboard would not dismiss the keyboard from the screen. We also had fields that would only take numbers but the full qwerty keyboard would be displayed. We agreed that this would cause some confusion to users and some dissatisfaction. 
