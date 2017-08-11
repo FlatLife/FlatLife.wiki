@@ -32,7 +32,7 @@ Personal Customization
 
 Added Billing Functionality
 - Adding a billing history to the billing section and allow notes/tags to each bill payment.
-
+- Giving the user more control and information over their bill payments.
 
 <h2>Schedule</h2>
 [[https://raw.githubusercontent.com/FlatLife/FlatLife/master/Mockups/Features Schedule.png|alt=octocat]]
