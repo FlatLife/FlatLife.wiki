@@ -1,1 +1,12 @@
-Update & Evaluation
+<h1>Update & Evaluation</h1>
+
+<h2>General Summary</h2>
+Due to time restraints for dates on when the program was due, there were many features that we as a team didn't have time to implement. Using our time we decided to focus on the core functionality of our application. While it was very bare we felt that what we had worked well and smoothly. Simply a lack of features and creative UI design was the downsides to our application. We will outline the usability of our program in its current state and the improvements that we will implement in this next stage of development.
+
+
+<h2>Testing and our Findings</h2>
+Over the semester break we all as a group tested the application ourselves looking for bugs and design flaws. Our functionality was working correctly. However the application felt very lackluster and lacking an enjoyable feel to it. We all agreed that while the UI layout was good, it was plain and basic and needed a makeover. More colors and images needed to populate the screen real-estate to keep things more interesting for the user.
+
+We also found that our application was lacking some basic features that users would tend to expect when it comes to using a modern application. We had problems with our keyboard functionality that were not intuitive to the user. Clicking on an area that was not populated by the keyboard would not dismiss the keyboard from the screen. We also had fields that would only take numbers but the full qwerty keyboard would be displayed. We agreed that this would cause some confusion to users and some dissatisfaction. 
+
+Other features that the application was lacking was features such as notifications and local alerts. Being able to edit things once they were created (notices, chores, bills) was a problem also. If you wanted to edit an item the user would have to delete it and create a new one.  
