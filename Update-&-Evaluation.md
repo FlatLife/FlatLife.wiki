@@ -10,4 +10,25 @@ Over the semester break we all as a group tested the application ourselves looki
 
 We also found that our application was lacking some basic features that users would tend to expect when it comes to using a modern application. We had problems with our keyboard functionality that were not intuitive to the user. Clicking on an area that was not populated by the keyboard would not dismiss the keyboard from the screen. We also had fields that would only take numbers but the full qwerty keyboard would be displayed. We agreed that this would cause some confusion to users and some dissatisfaction. 
 
-Other features that the application was lacking was features such as notifications and local alerts. Being able to edit things once they were created (notices, chores, bills) was a problem also. If you wanted to edit an item the user would have to delete it and create a new one.  
+Other features that the application was lacking was features such as notifications and local alerts. Being able to edit things once they were created (notices, chores, bills) was a problem also. If you wanted to edit an item the user would have to delete it and create a new one. These were some simple issues that we felt needed addressing quickly to make good improvements to our application.  
+
+
+<h2>Features and fixes to be implemented</h2>
+
+Local Notifications
+- Alerts for chores and bills.
+
+Keyboard Fixes
+- More fluid and functional keyboard use, fixes as mentioned above.
+
+Editing of created items
+- Bills, chores and notices able to be edited after creation.
+
+Personal Customization
+- Custom banners, colors and images to be able to uploaded to the application to add a more personal feel.
+
+Added Billing Functionality
+- Adding a billing history to the billing section and allow notes/tags to each bill payment.
+
+
+<h2>Schedule</h2>
