@@ -25,8 +25,7 @@ Keyboard Fixes
 
 Editing of created items
 - Bills, chores and notices able to be edited after creation.
-- This will give a better user experience being able to change reminders
-  without having to delete and start over.
+- This will give a better user experience being able to change reminders without having to delete and start over.
 
 Personal Customization
 - Custom banners, colors and images to be able to uploaded to the application to add a more personal feel.
