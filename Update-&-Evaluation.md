@@ -17,12 +17,16 @@ Other features that the application was lacking was features such as notificatio
 
 Local Notifications
 - Alerts for chores and bills.
+- This feature is very important for the design of our app.
+- Due to lack of time we weren't able to implement this feature for the first deliverable. 
 
 Keyboard Fixes
 - More fluid and functional keyboard use, fixes as mentioned above.
 
 Editing of created items
 - Bills, chores and notices able to be edited after creation.
+- This will give a better user experience being able to change reminders
+  without having to delete and start over.
 
 Personal Customization
 - Custom banners, colors and images to be able to uploaded to the application to add a more personal feel.
